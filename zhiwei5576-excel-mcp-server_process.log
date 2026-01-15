@@ -1,0 +1,2 @@
+[2026-01-15 11:12:24] [INFO] 项目类型判断: Node.js项目，使用MCP SDK，支持stdio协议
+[2026-01-15 11:13:25] [SUCCESS] 本地测试通过，发现8个工具: analyzeExcelStructure, exportExcelStructure, readSheetNames, readDataBySheetName, readSheetData, writeDataBySheetName, writeSheetData, clearFileCache
